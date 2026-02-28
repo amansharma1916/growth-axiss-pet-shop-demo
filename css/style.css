@@ -25,6 +25,11 @@
     box-sizing: border-box;
     transition: all .2s linear;
 }
+
+img{
+    max-width: 100%;
+    height: auto;
+}
  
 a{
     text-decoration: none;
@@ -32,7 +37,8 @@ a{
 
 html{
     font-size: 62.5%;
-    overflow: scroll;
+    overflow-y: auto;
+    overflow-x: hidden;
     scroll-padding: 7rem;
     scroll-behavior: smooth; 
 }
@@ -129,6 +135,8 @@ h1{
     align-items: center;
     /* height: 50vh; */
     background: url(../assets/hero.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
 }
 
 .home .home-content{
@@ -393,6 +401,15 @@ h1{
 }
 
 @media (max-width:768px){
+    section{
+        padding: 2rem 5%;
+    }
+
+    h1{
+        font-size: 4rem;
+        letter-spacing: .3rem;
+    }
+
     #menu-btn{
         display: initial;
     }
@@ -423,27 +440,147 @@ h1{
         display: block;
         margin: 2.5rem;
     }
+
+    .home{
+        padding-top: 8rem;
+    }
+
     .home .home-content{
         width: 100%;
-        padding-left: 4em;
+        padding-left: 0;
     }
-    /* .footer .footer-content p{
-        max-width: 85%;
-    } */
+
+    .home .home-content h3{
+        font-size: 4.8rem;
+    }
+
+    .home .home-content .desc{
+        font-size: 3.2rem;
+    }
+
+    .home .home-content p{
+        font-size: 2rem;
+    }
+
+    .footer .footer-content h3{
+        font-size: 4.2rem;
+    }
+
+    .footer .footer-content p,
+    .footer-bottom p,
+    .footer-bottom p a{
+        font-size: 2rem;
+    }
 }
 
 @media (max-width:450px){
     html{
         font-size: 50%;
     }
-    /* .footer .footer-content p{
-        max-width: 90%;
-    } */
+
+    section{
+        padding: 2rem 4%;
+    }
+
+    h1{
+        font-size: 3.4rem;
+        letter-spacing: .2rem;
+    }
+
+    .header .navbar{
+        width: 26rem;
+        right: 1rem;
+    }
+
+    .home .home-content h3{
+        font-size: 4rem;
+    }
+
+    .home .home-content .desc{
+        font-size: 2.8rem;
+    }
+
+    .home .home-content p{
+        font-size: 1.8rem;
+    }
+
+    .icons-container .icons h3{
+        font-size: 2.6rem;
+    }
+
+    .footer .footer-content h3{
+        font-size: 3.6rem;
+    }
+
+    .footer .footer-content p,
+    .footer-bottom p,
+    .footer-bottom p a{
+        font-size: 1.8rem;
+    }
+
+    .footer .socials a{
+        padding: 1.2rem;
+    }
+
     .footer .socials a i{
         font-size: 3.2rem;
         padding: .5rem;
         width: .5rem;
         margin: auto;
         text-align: center;
+    }
+}
+
+@media (max-width:360px){
+    html{
+        font-size: 45%;
+    }
+
+    section{
+        padding: 1.5rem 3%;
+    }
+
+    .header{
+        padding: 1.5rem 1rem;
+    }
+
+    .header .logo{
+        font-size: 2.1rem;
+    }
+
+    .header .navbar{
+        width: calc(100% - 2rem);
+        right: 1rem;
+    }
+
+    .header .navbar a{
+        margin: 1.8rem;
+        font-size: 1.8rem;
+    }
+
+    .home .home-content h3{
+        font-size: 3.4rem;
+    }
+
+    .home .home-content .desc{
+        font-size: 2.4rem;
+    }
+
+    .home .home-content p{
+        font-size: 1.6rem;
+    }
+
+    .footer .socials{
+        flex-wrap: wrap;
+        gap: .8rem;
+    }
+
+    .footer .socials a{
+        padding: .7rem;
+    }
+
+    .footer .socials a i{
+        font-size: 2.8rem;
+        width: auto;
     }
 }

@@ -80,4 +80,31 @@
     .pricing .pricelist .columns{
         width: 100%;
     }
+
+    .headers{
+        font-size: 2.2rem;
+    }
+
+    .price li{
+        padding: 14px;
+    }
+
+    .button{
+        font-size: 1.7rem;
+        padding: 8px 20px;
+    }
+  }
+
+  @media only screen and (max-width: 360px) {
+    .headers{
+        font-size: 2rem;
+    }
+
+    .price .grey{
+        font-size: 1.8rem;
+    }
+
+    .price .offers{
+        font-size: 1.4rem;
+    }
   }

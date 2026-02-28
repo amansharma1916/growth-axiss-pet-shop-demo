@@ -50,7 +50,7 @@
 
 .services .box-container{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(40rem, 2fr));
+    grid-template-columns: repeat(auto-fit, minmax(26rem, 1fr));
     gap: 2rem;
 }
 
@@ -94,4 +94,38 @@
 
 .services .box-container .box .btn:hover{
     color: white;
+}
+
+@media (max-width: 768px){
+    .service-info .service-content .content h3{
+        font-size: 4.2rem;
+    }
+
+    .services .box-container .box h3{
+        font-size: 3rem;
+    }
+
+    .services .box-container .box p{
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 450px){
+    .service-info .service-content .content h3{
+        font-size: 3.4rem;
+    }
+
+    .services .box-container .box h3{
+        font-size: 2.6rem;
+    }
+}
+
+@media (max-width: 360px){
+    .services .box-container{
+        grid-template-columns: 1fr;
+    }
+
+    .services .box-container .box{
+        padding: 2rem;
+    }
 }
